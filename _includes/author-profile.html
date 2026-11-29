@@ -171,6 +171,9 @@
       {% if author.zhihu %}
       <li><a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
       {% endif %}      
+      {% if author.amazon_wishlist %}
+        <li><a href="{{ author.amazon_wishlist }}"><i class="fab fa-fw fa-amazon icon-pad-right" aria-hidden="true"></i>Wish List</a></li>
+      {% endif %}
     </ul>
   </div>
 </div>
